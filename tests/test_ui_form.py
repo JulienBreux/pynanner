@@ -36,4 +36,11 @@ def test_home_page_is_responsive(client):
     assert "rounded-xl" in html
     assert "shadow-lg" in html
 
-
+def test_home_page_disables_button_on_submit(client):
+    """Test that the form disables the submit button during requests to prevent double submission."""
+    response = client.get('/')
+    html = response.data.decode('utf-8')
+    
+    # We will use hx-disabled-elt to disable the submit button during requests
+    assert "hx-disabled-elt" in html
+    assert "id=\"generate-btn\"" in html
