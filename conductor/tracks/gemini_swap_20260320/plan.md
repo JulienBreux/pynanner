@@ -15,6 +15,6 @@ This plan outlines the steps to refactor the codebase to use Google Gemini inste
 
 ## Phase 3: Flask Endpoint Refactoring
 - [x] Task: Write Tests for the updated Flask image generation endpoint. 5e2a278
-- [~] Task: Refactor the Flask endpoint to remove Nano Banana logic and use the new Gemini API client, ensuring the response matches what the current UI expects.
-- [ ] Task: Clean up and remove any dead Nano Banana code or references.
+- [x] Task: Refactor the Flask endpoint to remove Nano Banana logic and use the new Gemini API client, ensuring the response matches what the current UI expects. 5e2a278
+- [~] Task: Clean up and remove any dead Nano Banana code or references.
 - [ ] Task: Conductor - User Manual Verification 'Phase 3: Flask Endpoint Refactoring' (Protocol in workflow.md)
