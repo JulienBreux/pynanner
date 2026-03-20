@@ -26,3 +26,14 @@ def test_home_page_contains_loading_indicator(client):
     assert "id=\"spinner\"" in html
     assert "htmx-indicator" in html
 
+def test_home_page_is_responsive(client):
+    """Test that the home page includes Tailwind responsive classes for a modern look."""
+    response = client.get('/')
+    html = response.data.decode('utf-8')
+    
+    assert "max-w-2xl" in html
+    assert "w-full" in html
+    assert "rounded-xl" in html
+    assert "shadow-lg" in html
+
+
