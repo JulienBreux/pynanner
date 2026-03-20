@@ -17,4 +17,4 @@ def test_home_page_content(client):
     response = client.get('/')
     html = response.data.decode('utf-8')
     assert "<!DOCTYPE html>" in html
-    assert "<title>pynanner</title>" in html
+    assert "<title>PyNanner</title>" in html
