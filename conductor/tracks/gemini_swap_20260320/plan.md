@@ -8,7 +8,7 @@ This plan outlines the steps to refactor the codebase to use Google Gemini inste
 - [x] Task: Conductor - User Manual Verification 'Phase 1: Configuration & Environment Setup' (Protocol in workflow.md) b5d01de
 
 ## Phase 2: Gemini API Integration
-- [ ] Task: Add any necessary dependencies for Google Gemini (e.g., `google-generativeai`).
+- [~] Task: Add any necessary dependencies for Google Gemini (e.g., `google-generativeai`).
 - [ ] Task: Write Tests for the new Gemini API client integration.
 - [ ] Task: Implement the Gemini API client to handle prompt submissions and image generation responses.
 - [ ] Task: Conductor - User Manual Verification 'Phase 2: Gemini API Integration' (Protocol in workflow.md)
