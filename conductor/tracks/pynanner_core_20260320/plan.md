@@ -1,0 +1,30 @@
+# Implementation Plan - Build core pynanner image generation functionality
+
+This plan outlines the steps to build the core functionality of pynanner. It follows the TDD-based workflow defined in `conductor/workflow.md`.
+
+## Phase 1: Project Initialization & Environment Setup
+- [ ] Task: Initialize Python environment with `uv` and install dependencies (Flask, etc.)
+- [ ] Task: Create basic project structure (app/, tests/, static/, templates/)
+- [ ] Task: Configure environment variable handling for Nano Banana security key
+- [ ] Task: Conductor - User Manual Verification 'Phase 1: Project Initialization & Environment Setup' (Protocol in workflow.md)
+
+## Phase 2: Core Backend Development (Flask & Nano Banana Integration)
+- [ ] Task: Implement Flask application skeleton and basic routing
+- [ ] Task: Write Tests for Nano Banana API client integration
+- [ ] Task: Implement Nano Banana API client to handle prompt submissions and image retrieval
+- [ ] Task: Write Tests for the image generation endpoint
+- [ ] Task: Implement the image generation endpoint in Flask
+- [ ] Task: Conductor - User Manual Verification 'Phase 2: Core Backend Development (Flask & Nano Banana Integration)' (Protocol in workflow.md)
+
+## Phase 3: Web UI Development (HTMX & Tailwind CSS)
+- [ ] Task: Set up Tailwind CSS for styling the application
+- [ ] Task: Create the main layout and prompt input form using HTMX
+- [ ] Task: Implement the image display area with loading states (spinner) using HTMX
+- [ ] Task: Ensure the UI is responsive and follows the "Sleek/Modern" design guideline
+- [ ] Task: Conductor - User Manual Verification 'Phase 3: Web UI Development (HTMX & Tailwind CSS)' (Protocol in workflow.md)
+
+## Phase 4: Dockerization & Production Readiness
+- [ ] Task: Create a multi-stage Dockerfile for the application using `uv`
+- [ ] Task: Implement production-ready configurations (health checks, logging)
+- [ ] Task: Verify the application runs correctly within the Docker container
+- [ ] Task: Conductor - User Manual Verification 'Phase 4: Dockerization & Production Readiness' (Protocol in workflow.md)

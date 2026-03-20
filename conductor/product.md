@@ -1,0 +1,24 @@
+# Initial Concept
+A Python application (using uv) with a web UI. This application sets up an interface that allows prompting for images using Nano Banana. The security key for Nano Banana is passed as an environment variable when launching the application.
+Also create the associated Dockerfile.
+
+# Product Definition
+
+## Overview
+This project, **pynanner**, is a Python application built with a modern web UI. It provides an intuitive interface for prompting image generation using Nano Banana. The application is designed for ease of use and efficient deployment, utilizing `uv` for package management and Docker for containerization.
+
+## Target Users
+- **End Users**: Individuals seeking a simple and accessible web-based tool for interacting with Nano Banana.
+
+## Core Features
+- **Basic Prompting**: A straightforward text input field that allows users to submit prompts for image generation.
+- **Nano Banana Integration**: Securely communicates with the Nano Banana API using an environment-provided security key.
+- **Dockerized Deployment**: Includes a Dockerfile for easy, reproducible setup and deployment.
+
+## User Experience
+- **Sleek/Modern**: The interface will prioritize a contemporary, visually appealing design that is both functional and delightful to use.
+
+## Success Metrics
+- **High Performance**: Rapid response times and reliable image generation.
+- **Ease of Use**: A seamless setup process and a user-friendly interface.
+- **User Satisfaction**: Positive feedback on the overall experience and utility of the tool.
