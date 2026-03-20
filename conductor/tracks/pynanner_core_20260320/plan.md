@@ -9,8 +9,8 @@ This plan outlines the steps to build the core functionality of pynanner. It fol
 - [x] Task: Conductor - User Manual Verification 'Phase 1: Project Initialization & Environment Setup' (Protocol in workflow.md) 1cd7742
 
 ## Phase 2: Core Backend Development (Flask & Nano Banana Integration)
-- [~] Task: Implement Flask application skeleton and basic routing
-- [ ] Task: Write Tests for Nano Banana API client integration
+- [x] Task: Implement Flask application skeleton and basic routing ea7e8c6
+- [~] Task: Write Tests for Nano Banana API client integration
 - [ ] Task: Implement Nano Banana API client to handle prompt submissions and image retrieval
 - [ ] Task: Write Tests for the image generation endpoint
 - [ ] Task: Implement the image generation endpoint in Flask
