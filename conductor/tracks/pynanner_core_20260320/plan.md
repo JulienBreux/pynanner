@@ -24,7 +24,7 @@ This plan outlines the steps to build the core functionality of pynanner. It fol
 - [x] Task: Conductor - User Manual Verification 'Phase 3: Web UI Development (HTMX & Tailwind CSS)' (Protocol in workflow.md) 58f5f4b
 
 ## Phase 4: Dockerization & Production Readiness
-- [ ] Task: Create a multi-stage Dockerfile for the application using `uv`
+- [~] Task: Create a multi-stage Dockerfile for the application using `uv`
 - [ ] Task: Implement production-ready configurations (health checks, logging)
 - [ ] Task: Verify the application runs correctly within the Docker container
 - [ ] Task: Conductor - User Manual Verification 'Phase 4: Dockerization & Production Readiness' (Protocol in workflow.md)
