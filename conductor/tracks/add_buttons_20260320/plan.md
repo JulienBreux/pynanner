@@ -8,9 +8,9 @@ This plan outlines the steps to introduce "Save" and "Copy to Clipboard" buttons
 - [x] Task: Update tests in `tests/test_routes_generate.py` to ensure the HTML responses contain the new button elements and data attributes. [dad5c4c]
 - [x] Task: Conductor - User Manual Verification 'Phase 1: Frontend Structure & Buttons' (Protocol in workflow.md)
 
-## Phase 2: Client-side Logic (JavaScript)
+## Phase 2: Client-side Logic (JavaScript) [checkpoint: 0187e36]
 - [x] Task: Create a new static JavaScript file (e.g., `app/static/js/image-actions.js`) or add an inline `<script>` to `app/templates/index.html` to handle the click events for "Save" and "Copy" buttons using event delegation. [7c32a58]
 - [x] Task: Implement the "Save" logic: fetching the image source, creating a blob, and triggering a download with the format `{prompt}-{timestamp}.png`. [7c32a58]
 - [x] Task: Implement the "Copy" logic: using the `navigator.clipboard.write` API to copy the image blob to the clipboard. [7c32a58]
 - [x] Task: Implement the "Visual Feedback" logic: temporarily swapping the button icon SVG to a checkmark for 2 seconds on success. [7c32a58]
-- [~] Task: Conductor - User Manual Verification 'Phase 2: Client-side Logic (JavaScript)' (Protocol in workflow.md)
+- [x] Task: Conductor - User Manual Verification 'Phase 2: Client-side Logic (JavaScript)' (Protocol in workflow.md)
