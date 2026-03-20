@@ -141,16 +141,31 @@
                 }
             } else if (action === 'copy') {
                 try {
-                    const res = await fetch(img.src);
-                    const blob = await res.blob();
+                    const blob = await new Promise((resolve, reject) => {
+                        const copyImg = new Image();
+                        copyImg.crossOrigin = 'Anonymous';
+                        copyImg.onload = () => {
+                            const canvas = document.createElement('canvas');
+                            canvas.width = copyImg.width;
+                            canvas.height = copyImg.height;
+                            const ctx = canvas.getContext('2d');
+                            ctx.drawImage(copyImg, 0, 0);
+                            canvas.toBlob((b) => {
+                                if (b) resolve(b);
+                                else reject(new Error('Canvas toBlob failed'));
+                            }, 'image/png');
+                        };
+                        copyImg.onerror = reject;
+                        copyImg.src = img.src;
+                    });
                     
                     await navigator.clipboard.write([
-                        new ClipboardItem({ [blob.type]: blob })
+                        new ClipboardItem({ 'image/png': blob })
                     ]);
                     showFeedback();
                 } catch (err) {
                     console.error('Failed to copy image to clipboard:', err);
-                    alert('Failed to copy image to clipboard. Your browser might not support this feature.');
+                    alert('Failed to copy image to clipboard. Ensure you are on HTTPS or localhost.');
                 }
             }
         });
