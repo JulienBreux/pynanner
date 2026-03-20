@@ -4,8 +4,8 @@ This plan outlines the steps to refactor the codebase to use Google Gemini inste
 
 ## Phase 1: Configuration & Environment Setup
 - [x] Task: Update environment configuration (`.env.example`, `app/__init__.py`) to expect `GEMINI_API_KEY` instead of `NANO_BANANA_KEY`. 9787e32
-- [~] Task: Write Tests for configuration loading to ensure `GEMINI_API_KEY` is required and properly parsed.
-- [ ] Task: Conductor - User Manual Verification 'Phase 1: Configuration & Environment Setup' (Protocol in workflow.md)
+- [x] Task: Write Tests for configuration loading to ensure `GEMINI_API_KEY` is required and properly parsed. 6d66282
+- [~] Task: Conductor - User Manual Verification 'Phase 1: Configuration & Environment Setup' (Protocol in workflow.md)
 
 ## Phase 2: Gemini API Integration
 - [ ] Task: Add any necessary dependencies for Google Gemini (e.g., `google-generativeai`).
