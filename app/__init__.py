@@ -18,6 +18,7 @@ def create_app(test_config=None):
     app.config.from_mapping(
         SECRET_KEY=os.getenv("FLASK_SECRET_KEY", "dev"),
         GEMINI_API_KEY=os.getenv("GEMINI_API_KEY"),
+        HIDE_FOOTER_MENTION=os.getenv("HIDE_FOOTER_MENTION", "false").lower() in ("true", "1", "t", "y", "yes")
     )
 
     if test_config is None:
