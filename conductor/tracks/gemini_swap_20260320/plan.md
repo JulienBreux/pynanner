@@ -10,8 +10,8 @@ This plan outlines the steps to refactor the codebase to use Google Gemini inste
 ## Phase 2: Gemini API Integration
 - [x] Task: Add any necessary dependencies for Google Gemini (e.g., `google-generativeai`). 65fe2b8
 - [x] Task: Write Tests for the new Gemini API client integration. 503d667
-- [~] Task: Implement the Gemini API client to handle prompt submissions and image generation responses.
-- [ ] Task: Conductor - User Manual Verification 'Phase 2: Gemini API Integration' (Protocol in workflow.md)
+- [x] Task: Implement the Gemini API client to handle prompt submissions and image generation responses. 3854abc
+- [~] Task: Conductor - User Manual Verification 'Phase 2: Gemini API Integration' (Protocol in workflow.md)
 
 ## Phase 3: Flask Endpoint Refactoring
 - [ ] Task: Write Tests for the updated Flask image generation endpoint.
