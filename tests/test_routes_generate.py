@@ -10,7 +10,7 @@ def client():
 
 @patch('app.routes.generate_image')
 def test_generate_route_success(mock_generate, client):
-    """Test the /generate route successfully returns an image response."""
+    """Test the /generate route successfully returns an image response and history swap."""
     # Mock the API client response
     mock_generate.return_value = {"status": "success", "image_url": "data:image/png;base64,fake_data"}
     
@@ -22,6 +22,11 @@ def test_generate_route_success(mock_generate, client):
     html = response.data.decode('utf-8')
     assert '<img' in html
     assert 'src="data:image/png;base64,fake_data"' in html
+    
+    # Check for HTMX out-of-band swap for history
+    assert 'hx-swap-oob="afterbegin"' in html
+    assert 'id="history-list"' in html
+    assert 'A test prompt' in html
     
     mock_generate.assert_called_once_with("A test prompt", "test_key")
 
