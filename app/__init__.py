@@ -19,5 +19,8 @@ def create_app(test_config=None):
     else:
         # load the test config if passed in
         app.config.from_mapping(test_config)
+        
+    from app.routes import main_bp
+    app.register_blueprint(main_bp)
     
     return app
