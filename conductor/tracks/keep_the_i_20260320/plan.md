@@ -7,7 +7,7 @@ This plan outlines the steps to update the frontend to maintain a DOM-only histo
 - [x] Task: Update `app/templates/index.html` to include a structured placeholder for the "Hero" image and a separate container below it for the "History Carousel". [cdf3c5d]
 - [x] Task: Conductor - User Manual Verification 'Phase 1: Update Frontend Layout & Tests' (Protocol in workflow.md)
 
-## Phase 2: Implement HTMX Out-of-Band Swaps
+## Phase 2: Implement HTMX Out-of-Band Swaps [checkpoint: 1fbff85]
 - [x] Task: Update the `app/routes.py` `/generate` endpoint to return a compound HTML response: the new hero image AND an `hx-swap-oob="afterbegin"` block for the history list containing the generated image and the original prompt. [f57f4da]
 - [x] Task: Verify the styling (Tailwind CSS) of the history items so they form a responsive, smaller carousel-like list. [f57f4da]
-- [~] Task: Conductor - User Manual Verification 'Phase 2: Implement HTMX Out-of-Band Swaps' (Protocol in workflow.md)
+- [x] Task: Conductor - User Manual Verification 'Phase 2: Implement HTMX Out-of-Band Swaps' (Protocol in workflow.md)
