@@ -6,13 +6,28 @@
     <title>pynanner</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://unpkg.com/htmx.org@1.9.10"></script>
+    <style>
+        .htmx-indicator {
+            opacity: 0;
+            transition: opacity 200ms ease-in;
+            display: none;
+        }
+        .htmx-request .htmx-indicator {
+            opacity: 1;
+            display: inline-block;
+        }
+        .htmx-request.htmx-indicator {
+            opacity: 1;
+            display: inline-block;
+        }
+    </style>
 </head>
 <body class="bg-gray-100 text-gray-900 font-sans antialiased min-h-screen flex flex-col items-center justify-center">
     <div class="w-full max-w-2xl bg-white rounded-xl shadow-lg p-8">
         <h1 class="text-4xl font-extrabold text-center text-indigo-600 mb-2">pynanner</h1>
         <p class="text-center text-gray-500 mb-8">Generate images with a simple prompt.</p>
         
-        <form hx-post="/generate" hx-target="#image-container" class="space-y-4">
+        <form hx-post="/generate" hx-target="#image-container" hx-indicator="#spinner" class="space-y-4">
             <div>
                 <label for="prompt" class="sr-only">Prompt</label>
                 <textarea 
@@ -23,12 +38,16 @@
                     placeholder="Describe the image you want to generate..." 
                     required></textarea>
             </div>
-            <button type="submit" class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 px-4 rounded-lg transition duration-200">
-                Generate Image
+            <button type="submit" class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 px-4 rounded-lg transition duration-200 flex justify-center items-center gap-2">
+                <span>Generate Image</span>
+                <svg id="spinner" class="htmx-indicator animate-spin h-5 w-5 text-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                    <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                    <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                </svg>
             </button>
         </form>
 
-        <div id="image-container" class="mt-8 text-center min-h-[300px] flex items-center justify-center border-2 border-dashed border-gray-300 rounded-lg bg-gray-50">
+        <div id="image-container" class="mt-8 text-center min-h-[300px] flex items-center justify-center border-2 border-dashed border-gray-300 rounded-lg bg-gray-50 overflow-hidden">
             <span class="text-gray-400">Your generated image will appear here.</span>
         </div>
     </div>

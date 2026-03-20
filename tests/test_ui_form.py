@@ -16,3 +16,13 @@ def test_home_page_contains_htmx_form(client):
     assert "name=\"prompt\"" in html
     assert "<button" in html
     assert "hx-target=\"#image-container\"" in html
+
+def test_home_page_contains_loading_indicator(client):
+    """Test that the home page contains an htmx indicator for loading states."""
+    response = client.get('/')
+    html = response.data.decode('utf-8')
+    
+    assert "hx-indicator=\"#spinner\"" in html
+    assert "id=\"spinner\"" in html
+    assert "htmx-indicator" in html
+
