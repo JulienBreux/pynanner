@@ -12,7 +12,7 @@ def client():
 def test_generate_route_success(mock_generate, client):
     """Test the /generate route successfully returns an image response."""
     # Mock the API client response
-    mock_generate.return_value = {"status": "success", "image_url": "http://example.com/test.png"}
+    mock_generate.return_value = {"status": "success", "image_url": "data:image/png;base64,fake_data"}
     
     # Send a POST request to the endpoint
     response = client.post('/generate', data={"prompt": "A test prompt"})
@@ -21,7 +21,7 @@ def test_generate_route_success(mock_generate, client):
     assert response.status_code == 200
     html = response.data.decode('utf-8')
     assert '<img' in html
-    assert 'src="http://example.com/test.png"' in html
+    assert 'src="data:image/png;base64,fake_data"' in html
     
     mock_generate.assert_called_once_with("A test prompt", "test_key")
 
@@ -37,9 +37,9 @@ def test_generate_route_missing_prompt(mock_generate, client):
 @patch('app.routes.generate_image')
 def test_generate_route_api_error(mock_generate, client):
     """Test the /generate route when the API client fails."""
-    mock_generate.side_effect = Exception("API Error")
+    mock_generate.side_effect = Exception("Gemini API Error")
     
     response = client.post('/generate', data={"prompt": "A test prompt"})
     
     assert response.status_code == 500
-    assert "Error generating image" in response.data.decode('utf-8')
+    assert "Error generating image: Gemini API Error" in response.data.decode('utf-8')
