@@ -3,11 +3,11 @@
 This plan outlines the steps to rebrand the application from "pynanner" to "PyNanner", add the new provided logo, and set up the favicon. It follows the TDD-based workflow defined in `conductor/workflow.md`.
 
 ## Phase 1: Application Renaming
-- [ ] Task: Update the `README.md` to consistently refer to the application as `PyNanner`.
-- [ ] Task: Update the HTML `<title>` tag in `app/templates/index.html` from `pynanner` to `PyNanner`.
-- [ ] Task: Update the main UI header text (`<h1>`) in `app/templates/index.html` from `pynanner` to `PyNanner`.
-- [ ] Task: Run existing tests to ensure changing text hasn't broken any test assertions. Update `tests/test_routes.py` and `tests/test_routes_generate.py` if they assert for specific text.
-- [ ] Task: Conductor - User Manual Verification 'Phase 1: Application Renaming' (Protocol in workflow.md)
+- [x] Task: Update the `README.md` to consistently refer to the application as `PyNanner`. [5e8d0bd]
+- [x] Task: Update the HTML `<title>` tag in `app/templates/index.html` from `pynanner` to `PyNanner`. [f3b0dbf]
+- [x] Task: Update the main UI header text (`<h1>`) in `app/templates/index.html` from `pynanner` to `PyNanner`. [f3b0dbf]
+- [x] Task: Run existing tests to ensure changing text hasn't broken any test assertions. Update `tests/test_routes.py` and `tests/test_routes_generate.py` if they assert for specific text. [6c8d0f6]
+- [~] Task: Conductor - User Manual Verification 'Phase 1: Application Renaming' (Protocol in workflow.md)
 
 ## Phase 2: Logo and Favicon Integration
 - [ ] Task: Copy the image file from `/Users/julienbreux/Downloads/Gemini_Generated_Image_ex1yapex1yapex1y.png` to `app/static/logo.png`. Create the `app/static` directory if it doesn't exist.
