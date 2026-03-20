@@ -2,11 +2,11 @@
 
 This plan outlines the steps to build the core functionality of pynanner. It follows the TDD-based workflow defined in `conductor/workflow.md`.
 
-## Phase 1: Project Initialization & Environment Setup
+## Phase 1: Project Initialization & Environment Setup [checkpoint: 1cd7742]
 - [x] Task: Initialize Python environment with `uv` and install dependencies (Flask, etc.) 053dc2a
 - [x] Task: Create basic project structure (app/, tests/, static/, templates/) 62ecd1b
 - [x] Task: Configure environment variable handling for Nano Banana security key 8db825f
-- [~] Task: Conductor - User Manual Verification 'Phase 1: Project Initialization & Environment Setup' (Protocol in workflow.md)
+- [x] Task: Conductor - User Manual Verification 'Phase 1: Project Initialization & Environment Setup' (Protocol in workflow.md) 1cd7742
 
 ## Phase 2: Core Backend Development (Flask & Nano Banana Integration)
 - [ ] Task: Implement Flask application skeleton and basic routing
