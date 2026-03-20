@@ -2,10 +2,10 @@
 
 This plan outlines the steps to refactor the codebase to use Google Gemini instead of Nano Banana. It follows the TDD-based workflow defined in `conductor/workflow.md`.
 
-## Phase 1: Configuration & Environment Setup
+## Phase 1: Configuration & Environment Setup [checkpoint: b5d01de]
 - [x] Task: Update environment configuration (`.env.example`, `app/__init__.py`) to expect `GEMINI_API_KEY` instead of `NANO_BANANA_KEY`. 9787e32
 - [x] Task: Write Tests for configuration loading to ensure `GEMINI_API_KEY` is required and properly parsed. 6d66282
-- [~] Task: Conductor - User Manual Verification 'Phase 1: Configuration & Environment Setup' (Protocol in workflow.md)
+- [x] Task: Conductor - User Manual Verification 'Phase 1: Configuration & Environment Setup' (Protocol in workflow.md) b5d01de
 
 ## Phase 2: Gemini API Integration
 - [ ] Task: Add any necessary dependencies for Google Gemini (e.g., `google-generativeai`).
