@@ -15,6 +15,7 @@ This project, **PyNanner**, is a Python application built with a modern web UI. 
 - **Session History**: Maintains a temporary history of generated images and their prompts within the browser session, allowing users to review and compare their past creations.
 - **Image Actions**: Easily save generated images to your device or copy them directly to your clipboard for quick sharing.
 - **Attribution**: Features a subtle, toggleable footer attribution linking back to the open-source repository.
+- **CI/CD**: Automated GitHub Actions workflows ensure robust building and seamless publishing of Docker images to the GitHub Container Registry.
 - **Dockerized Deployment**: Includes a Dockerfile for easy, reproducible setup and deployment.
 
 ## User Experience
