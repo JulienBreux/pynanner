@@ -97,5 +97,63 @@
             </div>
         </div>
     </div>
+
+    <script>
+        document.addEventListener('click', async (e) => {
+            const btn = e.target.closest('button[data-action="copy"], button[data-action="save"]');
+            if (!btn) return;
+
+            const action = btn.dataset.action;
+            const prompt = btn.dataset.prompt || 'image';
+            const container = btn.closest('.relative.group');
+            const img = container ? container.querySelector('img') : null;
+            
+            if (!img || !img.src) return;
+
+            const showFeedback = () => {
+                const iconDefault = btn.querySelector('.icon-default');
+                const iconSuccess = btn.querySelector('.icon-success');
+                if (iconDefault && iconSuccess) {
+                    iconDefault.classList.add('hidden');
+                    iconSuccess.classList.remove('hidden');
+                    setTimeout(() => {
+                        iconDefault.classList.remove('hidden');
+                        iconSuccess.classList.add('hidden');
+                    }, 2000);
+                }
+            };
+
+            if (action === 'save') {
+                try {
+                    const timestamp = Date.now();
+                    const slug = prompt.toLowerCase().replace(/[^a-z0-9]+/g, '-').slice(0, 30).replace(/-$/, '');
+                    const filename = `${slug || 'image'}-${timestamp}.png`;
+                    
+                    const a = document.createElement('a');
+                    a.href = img.src;
+                    a.download = filename;
+                    document.body.appendChild(a);
+                    a.click();
+                    document.body.removeChild(a);
+                    showFeedback();
+                } catch (err) {
+                    console.error('Failed to save image:', err);
+                }
+            } else if (action === 'copy') {
+                try {
+                    const res = await fetch(img.src);
+                    const blob = await res.blob();
+                    
+                    await navigator.clipboard.write([
+                        new ClipboardItem({ [blob.type]: blob })
+                    ]);
+                    showFeedback();
+                } catch (err) {
+                    console.error('Failed to copy image to clipboard:', err);
+                    alert('Failed to copy image to clipboard. Your browser might not support this feature.');
+                }
+            }
+        });
+    </script>
 </body>
 </html>
