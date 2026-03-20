@@ -12,7 +12,8 @@ def health_check():
 
 @main_bp.route('/')
 def index():
-    return render_template('index.html')
+    show_footer = not current_app.config.get('HIDE_FOOTER_MENTION', False)
+    return render_template('index.html', show_footer=show_footer)
 
 @main_bp.route('/generate', methods=['POST'])
 def generate():
