@@ -13,6 +13,7 @@ This project, **pynanner**, is a Python application built with a modern web UI. 
 ## Core Features
 - **Basic Prompting**: A straightforward text input field that allows users to submit prompts for image generation.
 - **Google Gemini Integration**: Securely communicates with the Google Gemini API using an environment-provided security key (`GEMINI_API_KEY`).
+- **Session History**: Maintains a temporary history of generated images and their prompts within the browser session, allowing users to review and compare their past creations.
 - **Dockerized Deployment**: Includes a Dockerfile for easy, reproducible setup and deployment.
 
 ## User Experience
