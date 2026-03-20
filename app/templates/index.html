@@ -103,6 +103,7 @@
 
     <script>
         document.addEventListener('click', async (e) => {
+            // ... (rest of the script)
             const btn = e.target.closest('button[data-action="copy"], button[data-action="save"]');
             if (!btn) return;
 
@@ -173,5 +174,11 @@
             }
         });
     </script>
+    
+    {% if show_footer %}
+    <div class="fixed bottom-2 right-2 text-xs text-gray-400 hover:text-gray-600 transition-colors z-50">
+        <a href="https://github.com/JulienBreux/pynanner" target="_blank" rel="noopener noreferrer">With &lt;3 Julien Breux</a>
+    </div>
+    {% endif %}
 </body>
 </html>
