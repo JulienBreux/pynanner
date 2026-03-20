@@ -5,8 +5,7 @@ Also create the associated Dockerfile.
 # Product Definition
 
 ## Overview
-This project, **pynanner**, is a Python application built with a modern web UI. It provides an intuitive interface for prompting image generation using Google Gemini. The application is designed for ease of use and efficient deployment, utilizing `uv` for package management and Docker for containerization.
-
+This project, **PyNanner**, is a Python application built with a modern web UI. It provides an intuitive interface for prompting image generation using Google Gemini. The application is designed for ease of use and efficient deployment, utilizing `uv` for package management and Docker for containerization.
 ## Target Users
 - **End Users**: Individuals seeking a simple and accessible web-based tool for interacting with Google Gemini.
 
