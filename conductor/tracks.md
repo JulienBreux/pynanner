@@ -4,6 +4,6 @@ This file tracks all major tracks for the project. Each track has its own detail
 
 ---
 
-- [ ] **Track: Change NANO_BANANA_KEY for GEMINI_API_KEY**
+- [~] **Track: Change NANO_BANANA_KEY for GEMINI_API_KEY**
   *Link: [./tracks/gemini_swap_20260320/](./tracks/gemini_swap_20260320/)*
 

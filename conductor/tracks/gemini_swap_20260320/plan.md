@@ -3,7 +3,7 @@
 This plan outlines the steps to refactor the codebase to use Google Gemini instead of Nano Banana. It follows the TDD-based workflow defined in `conductor/workflow.md`.
 
 ## Phase 1: Configuration & Environment Setup
-- [ ] Task: Update environment configuration (`.env.example`, `app/__init__.py`) to expect `GEMINI_API_KEY` instead of `NANO_BANANA_KEY`.
+- [~] Task: Update environment configuration (`.env.example`, `app/__init__.py`) to expect `GEMINI_API_KEY` instead of `NANO_BANANA_KEY`.
 - [ ] Task: Write Tests for configuration loading to ensure `GEMINI_API_KEY` is required and properly parsed.
 - [ ] Task: Conductor - User Manual Verification 'Phase 1: Configuration & Environment Setup' (Protocol in workflow.md)
 
