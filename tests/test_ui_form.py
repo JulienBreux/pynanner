@@ -22,9 +22,9 @@ def test_home_page_contains_loading_indicator(client):
     response = client.get('/')
     html = response.data.decode('utf-8')
     
-    assert "hx-indicator=\"#spinner\"" in html
-    assert "id=\"spinner\"" in html
+    assert "hx-indicator=\"#generate-btn\"" in html
     assert "htmx-indicator" in html
+    assert "generating-text" in html
 
 def test_home_page_is_responsive(client):
     """Test that the home page includes Tailwind responsive classes for a modern look."""
