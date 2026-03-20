@@ -2,9 +2,9 @@ import os
 import pytest
 from app import create_app
 
-def test_app_loads_nano_banana_key_from_env(monkeypatch):
+def test_app_loads_gemini_api_key_from_env(monkeypatch):
     """Test that the application configures the GEMINI_API_KEY from the environment."""
-    test_key = "test_super_secret_nano_banana_key"
+    test_key = "test_super_secret_gemini_api_key"
     monkeypatch.setenv("GEMINI_API_KEY", test_key)
     
     app = create_app()
