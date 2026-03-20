@@ -4,8 +4,8 @@ This plan outlines the steps to build the core functionality of pynanner. It fol
 
 ## Phase 1: Project Initialization & Environment Setup
 - [x] Task: Initialize Python environment with `uv` and install dependencies (Flask, etc.) 053dc2a
-- [~] Task: Create basic project structure (app/, tests/, static/, templates/)
-- [ ] Task: Configure environment variable handling for Nano Banana security key
+- [x] Task: Create basic project structure (app/, tests/, static/, templates/) 62ecd1b
+- [~] Task: Configure environment variable handling for Nano Banana security key
 - [ ] Task: Conductor - User Manual Verification 'Phase 1: Project Initialization & Environment Setup' (Protocol in workflow.md)
 
 ## Phase 2: Core Backend Development (Flask & Nano Banana Integration)
