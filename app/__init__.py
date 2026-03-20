@@ -10,7 +10,7 @@ def create_app(test_config=None):
     # Load configuration
     app.config.from_mapping(
         SECRET_KEY=os.getenv("FLASK_SECRET_KEY", "dev"),
-        NANO_BANANA_KEY=os.getenv("NANO_BANANA_KEY"),
+        GEMINI_API_KEY=os.getenv("GEMINI_API_KEY"),
     )
 
     if test_config is None:
