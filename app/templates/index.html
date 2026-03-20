@@ -38,6 +38,10 @@
             opacity: 0.7;
             cursor: not-allowed;
         }
+        /* Auto-hide history container when it has no items */
+        #history-container:not(:has(#history-list > *)) {
+            display: none;
+        }
     </style>
 </head>
 <body class="bg-gray-100 text-gray-900 font-sans antialiased min-h-screen flex flex-col items-center justify-center">
@@ -70,7 +74,7 @@
             <span class="text-gray-400">Your generated image will appear here.</span>
         </div>
 
-        <div id="history-container" class="mt-10 w-full hidden">
+        <div id="history-container" class="mt-10 w-full">
             <h2 class="text-lg font-semibold text-gray-600 mb-4 pl-1">Previous Generations</h2>
             <div id="history-list" class="flex overflow-x-auto gap-4 pb-4 snap-x">
                 <!-- History items will be prepended here -->
