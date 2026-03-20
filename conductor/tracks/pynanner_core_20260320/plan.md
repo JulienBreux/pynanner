@@ -18,8 +18,8 @@ This plan outlines the steps to build the core functionality of pynanner. It fol
 
 ## Phase 3: Web UI Development (HTMX & Tailwind CSS)
 - [x] Task: Set up Tailwind CSS for styling the application 90a2aaf
-- [~] Task: Create the main layout and prompt input form using HTMX
-- [ ] Task: Implement the image display area with loading states (spinner) using HTMX
+- [x] Task: Create the main layout and prompt input form using HTMX be47129
+- [~] Task: Implement the image display area with loading states (spinner) using HTMX
 - [ ] Task: Ensure the UI is responsive and follows the "Sleek/Modern" design guideline
 - [ ] Task: Conductor - User Manual Verification 'Phase 3: Web UI Development (HTMX & Tailwind CSS)' (Protocol in workflow.md)
 
