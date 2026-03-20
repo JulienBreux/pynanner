@@ -28,6 +28,12 @@ def test_generate_route_success(mock_generate, client):
     assert 'id="history-list"' in html
     assert 'A test prompt' in html
     
+    # Check for save and copy buttons in hero image
+    assert 'button' in html
+    assert 'data-action="save"' in html
+    assert 'data-action="copy"' in html
+    assert 'data-prompt="A test prompt"' in html
+    
     mock_generate.assert_called_once_with("A test prompt", "test_key")
 
 @patch('app.routes.generate_image')

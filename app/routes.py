@@ -30,11 +30,27 @@ def generate():
         image_url = result.get('image_url')
         
         logger.info("Successfully generated image")
-        hero_image = f'<img src="{image_url}" alt="Generated Image" class="max-w-full rounded-lg shadow-md mt-4">'
+        
+        buttons_html = f'''
+        <div class="absolute top-2 right-2 flex gap-2 opacity-0 group-hover:opacity-100 transition-opacity z-10">
+            <button type="button" data-action="copy" data-prompt="{prompt}" class="bg-white/90 hover:bg-white text-gray-700 p-2 rounded-md shadow-sm transition-colors" title="Copy Image">
+                <svg width="16" height="16" class="icon-default"><use href="#icon-copy"></use></svg>
+                <svg width="16" height="16" class="icon-success hidden text-green-600"><use href="#icon-check"></use></svg>
+            </button>
+            <button type="button" data-action="save" data-prompt="{prompt}" class="bg-white/90 hover:bg-white text-gray-700 p-2 rounded-md shadow-sm transition-colors" title="Save Image">
+                <svg width="16" height="16" class="icon-default"><use href="#icon-save"></use></svg>
+                <svg width="16" height="16" class="icon-success hidden text-green-600"><use href="#icon-check"></use></svg>
+            </button>
+        </div>
+        '''
+        
+        hero_image = f'<div class="relative group inline-block mt-4"><img src="{image_url}" alt="Generated Image" class="max-w-full rounded-lg shadow-md block">{buttons_html}</div>'
+        
         history_item = f'''
         <div id="history-list" hx-swap-oob="afterbegin">
-            <div class="flex-shrink-0 w-48 bg-white border border-gray-200 rounded-lg overflow-hidden shadow-sm transition-all duration-300">
+            <div class="relative group flex-shrink-0 w-48 bg-white border border-gray-200 rounded-lg overflow-hidden shadow-sm transition-all duration-300">
                 <img src="{image_url}" alt="History Image" class="w-full h-32 object-cover">
+                {buttons_html}
                 <div class="p-2">
                     <p class="text-xs text-gray-600 truncate" title="{prompt}">{prompt}</p>
                 </div>
