@@ -1,9 +1,16 @@
 import os
+import logging
 from flask import Flask
 from dotenv import load_dotenv
 
 def create_app(test_config=None):
     load_dotenv()
+    
+    # Configure basic logging for Docker/Cloud environments
+    logging.basicConfig(
+        level=logging.INFO,
+        format='%(asctime)s - %(name)s - %(levelname)s - %(message)s'
+    )
     
     app = Flask(__name__, instance_relative_config=True)
     
